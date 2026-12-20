@@ -52,3 +52,11 @@
   timezone: AoE
   deadlines:
     Full paper: "2027-01-26 23:59"
+- name: "ISSTA 2027"
+  type: conference
+  url: "https://conf.researchr.org/home/issta-2027"
+  date: "Sep 7-10, 2027"
+  place: "Singapore"
+  timezone: AoE
+  deadlines:
+    Full paper: "2027-01-11 23:59"
