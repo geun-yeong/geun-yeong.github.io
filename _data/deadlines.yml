@@ -1,0 +1,54 @@
+# README.md의 'Deadlines'에서 필요한 예시를 복사해 아래에 붙여 넣으세요.
+# timezone은 AoE, KST, UTC 또는 "+02:00"처럼 적습니다.
+# deadlines에는 마감별 이름과 "YYYY-MM-DD HH:MM" 형식의 시각을 적습니다.
+
+- name: "AIF 2027"
+  type: workshop
+  url: "https://aiforensicsworkshop.com"
+  date: "May 20, 2027"
+  timezone: AoE
+  deadlines:
+    Abstract registration: "2027-02-05 23:59"
+    Paper submission: "2027-02-12 23:59"
+- name: "ACM CCS 2027 (First Cycle)"
+  type: conference
+  url: "https://www.sigsac.org/ccs/CCS2027/index.html"
+  date: "Oct 11-15, 2027"
+  place: "Atlanta, USA"
+  timezone: AoE
+  deadlines:
+    Abstract registration: "2027-01-11 23:59"
+    Full paper: "2027-01-15 23:59"
+- name: "ACM CCS 2027 (Second Cycle)"
+  type: conference
+  url: "https://www.sigsac.org/ccs/CCS2027/index.html"
+  date: "Oct 11-15, 2027"
+  place: "Atlanta, USA"
+  timezone: AoE
+  deadlines:
+    Abstract registration: "2027-04-12 23:59"
+    Full paper: "2027-04-19 23:59"
+- name: "DFC Americas 2027"
+  type: conference
+  url: "https://www.sigsac.org/ccs/CCS2027/index.html"
+  date: "Jul 20-23, 2027"
+  place: "Vancouver, Canada"
+  timezone: AoE
+  deadlines:
+    Full paper: "2027-01-11 23:59"
+- name: "IEEE ACSAC 2027"
+  type: conference
+  url: "https://www.acsac.org"
+  date: "Dec 6-10, 2027"
+  place: "Los Angeles, USA"
+  timezone: AoE
+  deadlines:
+    Full paper: "2027-05-26 23:59"
+- name: "USENIX Security 2027 (Second Cycle)"
+  type: conference
+  url: "https://www.usenix.org/conference/usenixsecurity27"
+  date: "Aug 11-13, 2027"
+  place: "Denver, USA"
+  timezone: AoE
+  deadlines:
+    Full paper: "2027-01-26 23:59"

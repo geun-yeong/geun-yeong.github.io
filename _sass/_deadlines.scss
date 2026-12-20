@@ -1,0 +1,114 @@
+.deadlines {
+    padding: 20px 0;
+    color: #272727;
+
+    header {
+        text-align: center;
+        margin-bottom: 36px;
+    }
+
+    h1 {
+        font-size: 2.5em;
+        margin-bottom: 8px;
+    }
+
+    header p {
+        margin: 0;
+        color: #666;
+    }
+
+    summary {
+        cursor: pointer;
+        padding: 16px 0;
+        font-weight: bold;
+    }
+}
+
+.deadline-empty {
+    padding: 44px 12px;
+    text-align: center;
+    color: #666;
+    background: #fafafa;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+
+    svg {
+        display: block;
+        margin: 0 auto 14px;
+        color: #444;
+    }
+
+    circle {
+        color: $accent;
+    }
+}
+
+.deadline-filters button {
+    background: none;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    padding: 10px 0;
+    margin-right: 1em;
+    color: #666;
+    font: inherit;
+    cursor: pointer;
+
+    &[aria-pressed="true"], &:hover {
+        color: #272727;
+        border-bottom-color: $accent;
+    }
+}
+
+.deadline:not([hidden]) {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 22px 0;
+    border-top: 1px solid #e0e0e0;
+    color: #555;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+
+    h2 {
+        color: #272727;
+        font-size: 1.35em;
+        margin: 2px 0;
+    }
+
+    h2 span {
+        font-size: .75em;
+    }
+}
+
+.deadline-time {
+    flex-shrink: 0;
+    text-align: right;
+
+    strong, time {
+        display: block;
+    }
+
+    strong {
+        font-size: 1.25em;
+        color: #272727;
+    }
+
+    time + time {
+        font-size: .9em;
+        color: #707070;
+    }
+}
+
+@media (max-width: 650px) {
+    .deadlines h1 {
+        font-size: 1.8em;
+    }
+
+    .deadline:not([hidden]) {
+        flex-direction: column;
+    }
+
+    .deadline-time {
+        text-align: left;
+    }
+}

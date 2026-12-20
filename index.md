@@ -164,7 +164,7 @@ layout: default
   에이전틱 AI 분야 개인정보 침해위험 실증분석<br/>
   <img src="https://img.shields.io/badge/Supported-PIPC-blue" alt="Static Badge" style="width: auto; height: auto;">
   <img src="https://img.shields.io/badge/Funded-PIPC-orange" alt="Static Badge" style="width: auto; height: auto;">
-  <img src="https://img.shields.io/badge/Participated-2026--Present-green" alt="Static Badge" style="width: auto; height: auto;">
+  <img src="https://img.shields.io/badge/Participated-2026--2026-red" alt="Static Badge" style="width: auto; height: auto;">
 - Development of Forensic Technologies for On-Device AI Models<br/>
   온디바이스 인공지능 모델 대상 포렌식 기술개발<br/>
   <img src="https://img.shields.io/badge/Supported-KIPoT-blue" alt="Static Badge" style="width: auto; height: auto;">
@@ -180,7 +180,7 @@ layout: default
   디지털 자산 시장에서의 악의적 금융 행위 방지를 위한 디지털 자산 거래 추적기술 개발<br/>
   <img src="https://img.shields.io/badge/Supported-IITP-blue" alt="Static Badge" style="width: auto; height: auto;">
   <img src="https://img.shields.io/badge/Funded-MSIT-orange" alt="Static Badge" style="width: auto; height: auto;">
-  <img src="https://img.shields.io/badge/Participated-2024--Present-green" alt="Static Badge" style="width: auto; height: auto;">
+  <img src="https://img.shields.io/badge/Participated-2024--2026-red" alt="Static Badge" style="width: auto; height: auto;">
 - Research on Data Acquisition and Analysis for Counter Anti-Forensics<br/>
   안티-포렌식 기술 대응을 위한 데이터 획득 및 분석 기술 연구<br/>
   <img src="https://img.shields.io/badge/Supported-KIPoT-blue" alt="Static Badge" style="width: auto; height: auto;">

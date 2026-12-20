@@ -1,0 +1,63 @@
+---
+layout: default
+title: Deadlines
+permalink: /deadlines/
+description: Selected conference and workshop submission deadlines.
+---
+
+<main class="deadlines">
+  <header>
+    <h1>{{ page.title }}</h1>
+    <p>Conference and workshop submissions</p>
+  </header>
+
+  {% if site.data.deadlines.size > 0 %}
+    <div class="deadline-filters" role="group" aria-label="Event type" hidden>
+      <button type="button" value="all" aria-pressed="true">All</button>
+      <button type="button" value="conference" aria-pressed="false">Conferences</button>
+      <button type="button" value="workshop" aria-pressed="false">Workshops</button>
+    </div>
+
+    <div id="upcoming-deadlines">
+      {% for event in site.data.deadlines %}
+        {% for deadline in event.deadlines %}
+          <article class="deadline" data-type="{{ event.type | downcase | escape }}">
+            <div>
+              <div class="deadline-label">{{ event.type | capitalize | escape }} · {{ deadline[0] | escape }}</div>
+              <h2>
+                {% if event.url %}
+                  <a href="{{ event.url | escape }}">{{ event.name | escape }} <span aria-hidden="true">↗</span></a>
+                {% else %}
+                  {{ event.name | escape }}
+                {% endif %}
+              </h2>
+              {% if event.date or event.place %}
+                <div>{{ event.date | escape }}{% if event.date and event.place %} · {% endif %}{{ event.place | escape }}</div>
+              {% endif %}
+            </div>
+            <div class="deadline-time">
+              <strong class="deadline-countdown"></strong>
+              <time datetime="{{ deadline[1] | replace: ' ', 'T' | escape }}" data-zone="{{ event.timezone | escape }}">{{ deadline[1] | escape }} {{ event.timezone | escape }}</time>
+            </div>
+          </article>
+        {% endfor %}
+      {% endfor %}
+    </div>
+    <p class="deadline-empty" id="no-upcoming" hidden>No upcoming deadlines.</p>
+    <details id="past-deadlines" hidden>
+      <summary>Past deadlines (<span></span>)</summary>
+      <div></div>
+    </details>
+    <script src="{{ '/js/deadlines.js' | relative_url }}" defer></script>
+  {% else %}
+    <div class="deadline-empty">
+      <svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <rect x="5" y="8" width="34" height="31" rx="4"/>
+        <path d="M5 17h34M14 4v8M30 4v8" stroke-linecap="round"/>
+        <path d="M12 24h4m4 0h4m4 0h4m-20 7h4m4 0h4"/>
+        <circle cx="30" cy="31" r="3" fill="currentColor" stroke="none"/>
+      </svg>
+      No deadlines listed yet.
+    </div>
+  {% endif %}
+</main>

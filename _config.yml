@@ -21,5 +21,7 @@ nav:
    link: "/"
  - name: "Posts"
    link: "/posts/"
+ - name: "Deadlines"
+   link: "/deadlines/"
  - name: "Contact"
    link: "/contact/"
